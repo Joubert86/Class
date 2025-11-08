@@ -1,0 +1,17 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: 0;
+}
+
+a {color: 
+    black}
+
+a:hover{
+    color: rgb(153, 232, 206);
+}
+
+header {
+    border: 1px solid red;
+    display: flex;
+}
